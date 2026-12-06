@@ -53,7 +53,7 @@
     "@changesets/cli": "3.1.0",
     "@total-typescript/ts-reset": "0.6.1",
     "@types/bun": "1.4.5",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "lefthook": "2.2.4",
     "tsup": "9.0.0",
     "typescript": "7.0.2",
